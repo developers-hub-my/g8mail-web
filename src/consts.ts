@@ -1,5 +1,5 @@
 export const SITE_URL = 'https://waumail.my';
-export const CONSOLE_URL = 'https://console.waumail.my';
+export const CONSOLE_URL = 'https://app.waumail.my';
 export const CONTACT_EMAIL = 'hello@waumail.my';
 
 // Sign-up link tagged so the console's analytics can tell which site CTA sent the visitor.

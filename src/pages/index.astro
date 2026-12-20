@@ -9,7 +9,7 @@ const mcpJson = `{
   <span class="k">"mcpServers"</span>: {
     <span class="k">"wau"</span>: {
       <span class="k">"type"</span>: <span class="v">"http"</span>,
-      <span class="k">"url"</span>: <span class="v">"https://console.waumail.my/mcp/wau"</span>,
+      <span class="k">"url"</span>: <span class="v">"https://app.waumail.my/mcp/wau"</span>,
       <span class="k">"headers"</span>: { <span class="k">"Authorization"</span>: <span class="v">"Bearer \${WAU_TOKEN}"</span> }
     }
   }
@@ -115,7 +115,7 @@ const faqs = [
                                 </div>
                             </div>
                         </div>
-                        <figcaption class="mockup-note">Sample data. The real inspector lives at console.waumail.my.</figcaption>
+                        <figcaption class="mockup-note">Sample data. The real inspector lives at app.waumail.my.</figcaption>
                     </figure>
                     <dl class="points">
                         <div><dt>Five ways to read one message</dt><dd>HTML in a sandboxed frame, plain text, raw source, parsed headers and attachments. Download the original <code>.eml</code> any time.</dd></div>
@@ -154,7 +154,7 @@ const faqs = [
 <span class="k">MAIL_PASSWORD</span>=<span class="v">&lt;inbox password&gt;</span>
 <span class="k">MAIL_ENCRYPTION</span>=<span class="v">null</span></pre>
 <pre id="s-curl" role="tabpanel" aria-labelledby="st-curl" tabindex="0" hidden><span class="c"># List captured messages in one inbox</span>
-<span class="k">curl</span> https://console.waumail.my/api/sandboxes/<span class="k">$INBOX_ID</span>/messages \
+<span class="k">curl</span> https://app.waumail.my/api/sandboxes/<span class="k">$INBOX_ID</span>/messages \
   -H <span class="v">"Authorization: Bearer $WAU_TOKEN"</span> \
   -H <span class="v">"X-API-Version: v1"</span></pre>
 <pre id="s-mcp" role="tabpanel" aria-labelledby="st-mcp" tabindex="0" hidden set:html={mcpJson}></pre>

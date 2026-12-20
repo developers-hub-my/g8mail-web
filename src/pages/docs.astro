@@ -17,7 +17,7 @@ const mcpJson = `{
   <span class="k">"mcpServers"</span>: {
     <span class="k">"wau"</span>: {
       <span class="k">"type"</span>: <span class="v">"http"</span>,
-      <span class="k">"url"</span>: <span class="v">"https://console.waumail.my/mcp/wau"</span>,
+      <span class="k">"url"</span>: <span class="v">"https://app.waumail.my/mcp/wau"</span>,
       <span class="k">"headers"</span>: { <span class="k">"Authorization"</span>: <span class="v">"Bearer \${WAU_TOKEN}"</span> }
     }
   }
@@ -47,12 +47,12 @@ const mcpJson = `{
 
             <h2 id="account">1. Create an account</h2>
             <p>
-                <a href={registerUrl('docs-step')}>Create an account at console.waumail.my</a>. A personal workspace and your first inbox are created for
+                <a href={registerUrl('docs-step')}>Create an account at app.waumail.my</a>. A personal workspace and your first inbox are created for
                 you. The Free plan needs no card.
             </p>
             <figure class="shot">
                 <a href="/screenshots/register.png"><img src="/screenshots/register.png" width="1440" height="900" loading="lazy" decoding="async" alt="Wau console sign-up form with name, email address and password fields." /></a>
-                <figcaption>Sign up at console.waumail.my.</figcaption>
+                <figcaption>Sign up at app.waumail.my.</figcaption>
             </figure>
 
             <h2 id="smtp">2. Point your app at Wau</h2>
@@ -110,7 +110,7 @@ const mcpJson = `{
             </figure>
             <div class="code">
                 <div class="code-head"><span>curl</span></div>
-<pre tabindex="0"><span class="k">curl</span> https://console.waumail.my/api/sandboxes \
+<pre tabindex="0"><span class="k">curl</span> https://app.waumail.my/api/sandboxes \
   -H <span class="v">"Authorization: Bearer $WAU_TOKEN"</span> \
   -H <span class="v">"X-API-Version: v1"</span></pre>
             </div>
@@ -125,7 +125,7 @@ const mcpJson = `{
 
             <h2 id="mcp">5. Optional: read mail from your coding agent</h2>
             <p>
-                Wau runs an MCP server at <code>https://console.waumail.my/mcp/wau</code>. It uses the same API token and the same workspace
+                Wau runs an MCP server at <code>https://app.waumail.my/mcp/wau</code>. It uses the same API token and the same workspace
                 roles as the console: any member can list inboxes and read messages; members and above can create inboxes, send test
                 messages, forward and delete messages; clearing an inbox needs admin; editing, rotating credentials or deleting an inbox needs
                 owner. Add it to your project's <code>.mcp.json</code>:

@@ -3,7 +3,7 @@
 Marketing landing page for **Wau** — developer email sandbox by G8Suite (proprietary, SaaS).
 
 - **Site**: [waumail.my](https://waumail.my)
-- **App (console)**: [console.waumail.my](https://console.waumail.my)
+- **App (console)**: [app.waumail.my](https://app.waumail.my)
 - **Stack**: [Astro](https://astro.build) 7 with plain CSS (Node 24), deployed on Netlify as a static site.
 
 

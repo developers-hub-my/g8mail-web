@@ -18,7 +18,7 @@ with sync_playwright() as p:
         page.wait_for_timeout(600)
         # Show the production console origin instead of the local one.
         page.evaluate("""o => { const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
-            while (w.nextNode()) w.currentNode.nodeValue = w.currentNode.nodeValue.replaceAll(o, 'https://console.waumail.my'); }""", BASE)
+            while (w.nextNode()) w.currentNode.nodeValue = w.currentNode.nodeValue.replaceAll(o, 'https://app.waumail.my'); }""", BASE)
         page.screenshot(path=f"{OUT}/{name}.png")
         print("saved", name)
 
